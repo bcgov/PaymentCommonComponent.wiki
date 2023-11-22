@@ -1,1 +1,1 @@
-Welcome to the PaymentCommonComponent wiki!
+Welcome to the DROP wiki!
