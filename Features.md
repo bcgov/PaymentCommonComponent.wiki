@@ -1,3 +1,6 @@
+[Home](.) > **Features** 
+***
+
 #### File Parsing
 
 - Files are pushed to SFTP and transferred to S3 which triggers a lambda to
@@ -26,6 +29,8 @@
 - The API documentation for GC Notify sits
   [here](https://documentation.notification.canada.ca/en/)
 
+[[images/application_flow.png]]
+
 #### Authentication
 
 The app includes an authentication layer for all endpoints but health check
@@ -39,6 +44,14 @@ Basic Auth.
 An AuthGuard then makes a request to the API Portal using those credentials to
 retrieve a token if the account is valid. The AuthGuard is globally applied,
 except for instances defined by the @Public() decorator.
+
+[[images/role_based_access.png]]
+
+
+#### API
+
+## API Flow
+[[images/api_flow.png]]
 
 #### Versioning
 
