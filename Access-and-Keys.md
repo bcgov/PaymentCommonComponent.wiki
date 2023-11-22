@@ -1,7 +1,3 @@
-* [Communication](#communication)
-* [Development Tools](#development-tools)
-* [Secrets and Keys](#secrets-and-keys)
-
 #### Communication:
 
 Contact the product owner for the following:
