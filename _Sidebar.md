@@ -4,14 +4,12 @@
 * [About DROP](About-DROP)
     * [Tech Stack](Tech-Stack)
 * [Features](Features)
-
     * [File Parsing](file-parsing)
     * [Record Matching](record-matching)
     * [Alerting](alerting)
     * [Reports](reports)
 * [Development](Development) 
     * [Getting Started](Getting-Started)
-        
         * [Tools Check](Tools-Check)
         * [Environment Variables](Environment-Variables)
     * [AWS and Minio Config](AWS-and-Minio-Config)
@@ -28,4 +26,3 @@
     * [Test](test)
     * [Prod](prod)
 * [Useful Links](Useful-Links)
-    
