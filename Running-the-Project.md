@@ -1,4 +1,4 @@
-[Home](.) > **Local Development** 
+[Home](.) > [Getting Started](Getting-Started) > **Running the Project**
 ***
 
 * [Docker](Docker)

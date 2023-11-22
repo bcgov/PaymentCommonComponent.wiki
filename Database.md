@@ -1,5 +1,6 @@
-[Home](.) > [Local Development](Local-Development) > **Database**
+[Home](.) > [Development](Development) > [Running the Project](Running-the-Project) > **Database**
 ***
+
 #### Database
 
 - Make sure the project is up and running by using the docker make commands

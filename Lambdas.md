@@ -1,4 +1,4 @@
-[Home](.) > [Local Development](Local-Development) > **Lambdas**
+[Home](.) > [Development](Development) > [Running the Project](Running-the-Project) > **Lambdas**
 ***
 
 ### Lambdas

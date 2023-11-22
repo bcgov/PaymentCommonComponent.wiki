@@ -1,4 +1,4 @@
-[Home](.) > [Getting Started](Getting-Started) > **AWS and Minio Config**
+[Home](.) > [Development](Development) > [Getting Started](Getting-Started) > **AWS and Minio Config**
 ***
 
 #### AWS Minio Config

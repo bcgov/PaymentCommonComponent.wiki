@@ -1,4 +1,4 @@
-[Home](.) > [Getting Started](Getting-Started) > **Tools Check**
+[Home](.) > [Development](Development) > [Getting Started](Getting-Started) > **Tools Check**
 ***
 
 Run this command to automatically check for the required prereqs or consult the

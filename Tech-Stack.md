@@ -1,4 +1,4 @@
-[Home](.) > [Getting Started](Getting-Started) > **Tech Stack**
+[Home](.) > [Development](Development) > [Getting Started](Getting-Started) > **Tech Stack**
 ***
 
 - Database: Postgres
