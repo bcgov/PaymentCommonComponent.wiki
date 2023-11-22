@@ -1,6 +1,7 @@
 #### Table of Contents
 
 * [Home](Home)
+* [About DROP](About-DROP)
 * [Features](Features)
 * [Getting Started](Getting-Started)
    * [Tech Stack](Tech-Stack)
