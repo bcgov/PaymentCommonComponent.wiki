@@ -1,7 +1,7 @@
 [Home](.) > **Useful Links** 
 ***
 
-[Glossary of Terms](https://github.com/bcgov/PaymentCommonComponent/docs/Glossary_Terms.docx)
+[Glossary of Terms](https://github.com/bcgov/PaymentCommonComponent/blob/main/docs/Glossary_Terms.docx)
 
 [Confluence](https://bcdevex.atlassian.net/wiki/spaces/CCP/pages/957612054/DROP+Discrepancy+Report+On+Payments)
 
