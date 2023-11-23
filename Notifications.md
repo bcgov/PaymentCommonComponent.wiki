@@ -10,5 +10,5 @@
 - The API documentation for GC Notify sits
   [here](https://documentation.notification.canada.ca/en/)
 
-[[images/application_flow.png]]
+
 
