@@ -1,6 +1,7 @@
 #### Table of Contents
 
 * [Home](Home)
+* [Payments Overview](Payments-Overview)
 * [About DROP](About-DROP)
 * [Tech Stack](Tech-Stack)
 * [Features](Features)
