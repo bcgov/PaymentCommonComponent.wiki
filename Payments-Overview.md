@@ -56,4 +56,4 @@
 
 8. **Cheque Disbursements**:
 * Administered by LOBs, requisitioned through the Corporate Financial System.
-Cheques printed and mailed by BC Mail Plus, with BCM involved in post-production activities.
+* Cheques printed and mailed by BC Mail Plus, with BCM involved in post-production activities.
