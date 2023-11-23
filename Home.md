@@ -8,6 +8,8 @@ cash management deposit files.
 
 * [About DROP](About-DROP)
 
+* [Payments Overview] (Payments-Overview)
+
 * [Features](Features)
 
 * [Getting Started](Getting-Started)
