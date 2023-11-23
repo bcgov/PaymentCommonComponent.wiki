@@ -36,8 +36,8 @@ cash management deposit files.
 * Daily totals are sent to the General Ledger based on payment methods.
 
 2. **Invoices & Direct Sales**:
-* * Invoices issued based on the LOB's nature, with some transactions recorded at the time of sale.
-* * Payment methods include credit/debit cards, online banking, EFTs, wires, PAD, cheques, and cash.
+* Invoices issued based on the LOB's nature, with some transactions recorded at the time of sale.
+* Payment methods include credit/debit cards, online banking, EFTs, wires, PAD, cheques, and cash.
 
 3. **Payment Channels**:
 * Payments made online, in person, via telephone, or postal mail.
