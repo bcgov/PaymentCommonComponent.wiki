@@ -6,16 +6,18 @@ cash management deposit files.
 
 ***
 
+* [Home](Home)
+
+* [Payments Overview](Payments-Overview)
+
 * [About DROP](About-DROP)
 
-* [Payments Overview](https://github.com/bcgov/PaymentCommonComponent/wiki/Payments-Overview)
+* [Tech Stack](Tech-Stack)
 
 * [Features](Features)
 
-* [Getting Started](Getting-Started)
+* [Development](Development) 
 
-* [Local Development](Local-Development) 
-
-* [Deployments](Deployments)
+* [Deployment](Deployment)
 
 * [Useful Links](Useful-Links)
