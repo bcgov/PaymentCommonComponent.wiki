@@ -1,10 +1,10 @@
-# Discrepancy Reports on Payments (DROP)
+# **Discrepancy Reports on Payments (DROP)**
 
 DROP automates the manual process of finding and reporting discrepancies between
 ministry line of business transactions and Provincial Treasury’s bank and
 cash management deposit files.
 
-## Payments Overview
+## **Payments Overview**
 
 ### **Five Main Players in BC Government Payments' Landscape**:
 
@@ -31,7 +31,7 @@ cash management deposit files.
 ### **Payment Processes****:
 
 * **Inbound Payments**:
-* * LOBs collect revenue, recorded in sub-ledgers.
+> LOBs collect revenue, recorded in sub-ledgers.
 * * BCM's mainframe system records revenue in the CFS General Ledger.
 * * Daily totals are sent to the General Ledger based on payment methods.
 
