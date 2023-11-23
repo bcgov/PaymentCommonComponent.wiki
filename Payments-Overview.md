@@ -54,6 +54,6 @@
 * Conducted directly by BCM staff through online banking platforms.
 * Used for high-value and international payments, with entries recorded in the General Ledger.
 
-8. **Cheque Disbursements***:
+8. **Cheque Disbursements**:
 * Administered by LOBs, requisitioned through the Corporate Financial System.
 Cheques printed and mailed by BC Mail Plus, with BCM involved in post-production activities.
