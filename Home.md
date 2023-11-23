@@ -31,10 +31,8 @@ cash management deposit files.
 ### **Payment Processes**:
 
 * **Inbound Payments**:
-
-***
- LOBs collect revenue, recorded in sub-ledgers.
-* * BCM's mainframe system records revenue in the CFS General Ledger.
+ * LOBs collect revenue, recorded in sub-ledgers.
+ * BCM's mainframe system records revenue in the CFS General Ledger.
 * * Daily totals are sent to the General Ledger based on payment methods.
 
 * **Invoices & Direct Sales**:
