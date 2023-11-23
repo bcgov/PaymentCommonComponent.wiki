@@ -5,6 +5,7 @@
 * [About DROP](About-DROP)
 * [Tech Stack](Tech-Stack)
 * [Features](Features)
+    * [Data Parsing](data-submission)
     * [File Parsing](file-parsing)
     * [Record Matching](record-matching)
     * [Alerting](alerting)
