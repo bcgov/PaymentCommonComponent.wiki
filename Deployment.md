@@ -1,4 +1,4 @@
-[Home](.) > **Deployments** 
+[Home](.) > **Deployment** 
 ***
 
 ### Tag Based Deployments:
