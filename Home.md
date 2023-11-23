@@ -28,10 +28,12 @@ cash management deposit files.
 * Seven banks house the Consolidated Revenue Fund for the BC Government.
 * Facilitate fund transfers and storage, sending daily transaction files to BCM.
 
-### **Payment Processes****:
+### **Payment Processes**:
 
 * **Inbound Payments**:
-> LOBs collect revenue, recorded in sub-ledgers.
+
+***
+ LOBs collect revenue, recorded in sub-ledgers.
 * * BCM's mainframe system records revenue in the CFS General Ledger.
 * * Daily totals are sent to the General Ledger based on payment methods.
 
