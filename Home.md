@@ -6,7 +6,7 @@ cash management deposit files.
 
 ## Payments Overview
 
-**Five Main Players in BC Government Payments' Landscape**:
+### Five Main Players in BC Government Payments' Landscape**:
 
 1. **Individuals and Businesses**:
 * British Columbians, individuals, businesses, partners, vendors, etc.
@@ -28,7 +28,7 @@ cash management deposit files.
 * Seven banks house the Consolidated Revenue Fund for the BC Government.
 * Facilitate fund transfers and storage, sending daily transaction files to BCM.
 
-**Payment Processes**:
+### Payment Processes**:
 
 * **Inbound Payments**:
 * * LOBs collect revenue, recorded in sub-ledgers.
