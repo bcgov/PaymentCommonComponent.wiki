@@ -30,38 +30,38 @@ cash management deposit files.
 
 ### **Payment Processes**:
 
-* **Inbound Payments**:
- * LOBs collect revenue, recorded in sub-ledgers.
- * BCM's mainframe system records revenue in the CFS General Ledger.
-* * Daily totals are sent to the General Ledger based on payment methods.
+1.  **Inbound Payments**:
+* LOBs collect revenue, recorded in sub-ledgers.
+* BCM's mainframe system records revenue in the CFS General Ledger.
+* Daily totals are sent to the General Ledger based on payment methods.
 
-* **Invoices & Direct Sales**:
+2. **Invoices & Direct Sales**:
 * * Invoices issued based on the LOB's nature, with some transactions recorded at the time of sale.
 * * Payment methods include credit/debit cards, online banking, EFTs, wires, PAD, cheques, and cash.
 
-* **Payment Channels**:
-* * Payments made online, in person, via telephone, or postal mail.
-* * Payment methods vary across channels.
+3. **Payment Channels**:
+* Payments made online, in person, via telephone, or postal mail.
+* Payment methods vary across channels.
 
-* **Reconciliation**:
-* * Internal and external processes reconcile LOB sub-ledgers with the General Ledger.
-* * Discrepancies analyzed to determine internal or bank errors.
+4. **Reconciliation**:
+* Internal and external processes reconcile LOB sub-ledgers with the General Ledger.
+* Discrepancies analyzed to determine internal or bank errors.
 
-* **Outbound Payments**:
-* * LOBs send payments to external parties, ranging from recurring to ad hoc transactions.
-* * Payment methods include EFT, wire, and cheque.
+5. **Outbound Payments**:
+* LOBs send payments to external parties, ranging from recurring to ad hoc transactions.
+* Payment methods include EFT, wire, and cheque.
 
-* **Banking & Cash Management's Automated Funds Transfer (AFT) System**:
-* * Receives EFT files from LOBs, CFS, and Telus Payroll system.
-* * Releases transaction files to Central 1 Credit Union for disbursement.
-* * General Ledger entries recorded automatically or manually by LOBs.
+6. **Banking & Cash Management's Automated Funds Transfer (AFT) System**:
+* Receives EFT files from LOBs, CFS, and Telus Payroll system.
+* Releases transaction files to Central 1 Credit Union for disbursement.
+* General Ledger entries recorded automatically or manually by LOBs.
 
-* **Wire Payments**:
-* * Conducted directly by BCM staff through online banking platforms.
-* * Used for high-value and international payments, with entries recorded in the General Ledger.
+7. **Wire Payments**:
+* Conducted directly by BCM staff through online banking platforms.
+* Used for high-value and international payments, with entries recorded in the General Ledger.
 
-* **Cheque Disbursements**:
-* * Administered by LOBs, requisitioned through the Corporate Financial System.
+8. **Cheque Disbursements**:
+* Administered by LOBs, requisitioned through the Corporate Financial System.
 Cheques printed and mailed by BC Mail Plus, with BCM involved in post-production activities.
 
 ***
