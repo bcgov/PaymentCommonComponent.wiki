@@ -1,7 +1,7 @@
 [Home](.) > [Development](Development) > [Getting Started](Getting-Started) > **AWS and Minio Config**
 ***
 
-#### AWS Minio Config
+## AWS Minio Config
 
 Generate or update AWS config:
 
@@ -22,7 +22,7 @@ Example:
         output = json
 
 
-#### AWS Minio Credentials
+## AWS Minio Credentials
 
 Generate or update aws-pcc and minio credentials:
 ```bash
