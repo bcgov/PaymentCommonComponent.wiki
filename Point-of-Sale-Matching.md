@@ -19,9 +19,9 @@ service.setHeuristics(ministry: Ministries): void;
 
 - `ministry`: The ministry for which heuristics need to be set, represented by an enum value (e.g., `Ministries.SBC`). This determines the matching rules.
 
-### 2. Reconciliation
+#### 2. Reconciliation
 
-To perform reconciliation, you can call the `reconcile` method. This method matches pending payments with pending deposits based on the configured heuristics.
+This method matches pending payments with pending deposits based on the configured heuristics.
 
 ```typescript
 async reconcile(
@@ -40,7 +40,7 @@ async reconcile(
 
 - `currentDate`: The current date used for updating the progress of matching operations.
 
-### 3. Match Results
+#### 3. Match Results
 
 The `reconcile` method returns a promise that resolves to an object containing information about the reconciliation process. Here are some of the key properties in the result:
 
