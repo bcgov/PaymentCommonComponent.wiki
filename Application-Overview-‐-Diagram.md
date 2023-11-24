@@ -1,1 +1,0 @@
-Application Overview - Actions and Resources

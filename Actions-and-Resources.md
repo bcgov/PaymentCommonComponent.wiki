@@ -1,6 +1,4 @@
-## Application Overview
-
-### Actions and Resources 
+## Actions and Resources 
 
 - Data is submitted via SFTP
    - SFTP
@@ -40,6 +38,4 @@
    - Alert Lambda 
 
 
-## Application Flow
 
-[[images/application_flow.png]]
