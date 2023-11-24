@@ -9,6 +9,8 @@
 * [Features](Features)
     * [Data Submission](data-submission)
     * [Record Matching](record-matching)
+       * [Point Of Sale Matching](pos-reconciliation)
+
     * [Notifications](Notifications)
     * [Reports](Reports)
     * [Authentication](Authentication)
