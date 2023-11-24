@@ -18,6 +18,7 @@
 * [Tech Stack](Tech-Stack)
 * [Development](Development) 
     * [Getting Started](Getting-Started)
+        * [Dependencies](dependencies)
         * [Tools Check](Tools-Check)
         * [Environment Variables](Environment-Variables)
         * [AWS and Minio Config](AWS-and-Minio-Config)
