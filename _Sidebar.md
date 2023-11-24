@@ -5,7 +5,7 @@
 * [Payments Overview](Payments-Overview)
 * [Features](Features)
     * [Application Overview - Resources and Actions](Application-Overview-Resources-and-actions)
-    * [Application Overview - Diagram](Application-Overview---Diagram)
+    * [Application Overview - Diagram](Application-Overview-:-:-Diagram)
     * [Data Submission](data-submission)
     * [Record Matching](record-matching)
     * [Notifications](Notifications)
