@@ -1,16 +1,7 @@
 [Home](.) > [Development](Development) > [Getting Started](Getting-Started) > **Environment Variables**
 ***
 
-
-#### Environment Variables
-
-To generate the .env file run:
-
-```bash
-cp .config/.env.example .env
-```
-
-#### Environment Variables
+## Environment Variables
 
 To generate the .env file run:
 
