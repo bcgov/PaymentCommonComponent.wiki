@@ -1,7 +1,7 @@
 [Home](.) > [Features](features) > **Record Matching**
 ***
 
-#### Record Matching
+## Record Matching
 
 - Lambda searches for discrepancies in the data and updates the “status” of each
   row item
