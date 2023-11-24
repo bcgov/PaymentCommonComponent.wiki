@@ -6,7 +6,7 @@
 * [Features](Features)
     * [Application Overview](Application-Overview)
       * [Actions and Resources](actions-and-resources)
-      * [Application Diagram](Application-Diagram)
+      * [Diagram](Diagram)
     * [Data Submission](data-submission)
     * [Record Matching](record-matching)
     * [Notifications](Notifications)
