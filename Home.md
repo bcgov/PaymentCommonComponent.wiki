@@ -10,7 +10,7 @@ cash management deposit files.
 
 * [Payments Overview](Payments-Overview)
 
-* [Glossary](Glossary)
+* [Glossary Of Terms](Glossary-Of-Terms)
 
 * [About DROP](About-DROP)
 
