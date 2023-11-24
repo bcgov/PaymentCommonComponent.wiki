@@ -29,7 +29,7 @@
         * [Tests](Tests)
 * [Deployments And Infrastructure](Deployments-And-Infrastructure)
     * [Terraform](terraform)
-    * [Webpack](webpack)
+    * [Webpack Config](webpack-config)
     * [Tag Based Deployments](tag-based-deployments)
     * [Tools](Tools)
     * [Dev](dev)
