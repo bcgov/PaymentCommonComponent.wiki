@@ -1,4 +1,4 @@
-[Home](.) > [Features](features) > [Cash Matching](cash-matching) > **Cash Matching**
+[Home](.) > [Features](features) > [Record Matching](record-matching) > **Cash Matching**
 ***
 
 ## Cash Matching
