@@ -3,9 +3,6 @@
 
 ### Tag Based Deployments:
 
-```bash
-make tag-<env>
-```
 
 Deployments and builds are initiated via GitHub actions.
 
@@ -30,5 +27,10 @@ make plan
 ```
 ```bash
 make apply
+```
+
+Tagging and Deployment:
+```
+make tag-<env-name>
 ```
 
