@@ -1,7 +1,7 @@
 [Home](.) > [Features](features) > **Notifications**
 ***
 
-#### Notifications
+## Notifications
 
 - Notifies users if data files are missing, or if there are errors in the files
   during parsing
