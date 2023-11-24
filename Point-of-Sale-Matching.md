@@ -1,4 +1,7 @@
-## POS Reconciliation
+[Home](.) > [Features](features) > [Record Matching](record-matching) > **Point Of Sale Matching**
+***
+
+## POS Matching
 
 ### Overview
 
