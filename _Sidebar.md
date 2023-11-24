@@ -1,9 +1,8 @@
 #### Table of Contents
 
 * [Home](Home)
-* [Payments Overview](Payments-Overview)
 * [About DROP](About-DROP)
-* [Tech Stack](Tech-Stack)
+* [Payments Overview](Payments-Overview)
 * [Features](Features)
     * [Overview](Overview)
     * [Data Submission](data-submission)
@@ -13,6 +12,7 @@
     * [Reports](Reports)
     * [Authentication](Authentication)
     * [API](API)
+* [Tech Stack](Tech-Stack)
 * [Development](Development) 
     * [Getting Started](Getting-Started)
         * [Tools Check](Tools-Check)
