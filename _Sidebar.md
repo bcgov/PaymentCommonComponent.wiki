@@ -10,7 +10,7 @@
     * [Data Submission](data-submission)
     * [Record Matching](record-matching)
        * [Point Of Sale Matching](pos-reconciliation)
-
+       * [Cash Matching](cash-matching)
     * [Notifications](Notifications)
     * [Reports](Reports)
     * [Authentication](Authentication)
