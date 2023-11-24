@@ -28,6 +28,7 @@
         * [Lambdas](Lambdas)
         * [Tests](Tests)
 * [Deployment](Deployment)
+    * [Tag Based Deployments](tag-based-deployments)
     * [Tools](Tools)
     * [Dev](dev)
     * [Test](test)
