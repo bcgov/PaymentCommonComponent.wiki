@@ -6,7 +6,6 @@
 * [Features](Features)
     * [Overview](Overview)
     * [Data Submission](data-submission)
-    * [Alerting](alerting)
     * [Record Matching](record-matching)
     * [Notifications](Notifications)
     * [Reports](Reports)
