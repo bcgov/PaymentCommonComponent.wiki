@@ -1,3 +1,6 @@
+[Home](.) > [Features](features) > [Cash Matching](cash-matching) > **Cash Matching**
+***
+
 ## Cash Matching
 
 Reconciliation should run daily for each SBC location. For each location, the cash_deposit table is queried for a list of deposit dates specific to the location, and then for each date on which a deposit has occured, the cash match reconciliation service is called. Cash deposits may have more than one deposit on a single deposit date, but each deposit must have only one corresponding transaction fiscal-close_date. The sum of all cash payments from one fiscal close date for a location is matched to the deposit amount.
