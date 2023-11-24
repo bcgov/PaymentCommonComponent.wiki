@@ -1,6 +1,7 @@
 [Home](.) > [Features](features) > **Record Matching**
 ***
 
-- [POS Reconciliation](pos-reconciliation)
-- [Cash Reconciliation](cash-reconciliation)
+* [Point Of Sale Matching](Point-Of-Sale-Matching)
+
+* [Cash Matching](cash-matching)
 
