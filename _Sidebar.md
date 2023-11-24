@@ -2,7 +2,6 @@
 
 * [Home](Home)
 * [Payments Overview](Payments-Overview)
-* [Glossary of Terms](Glossary-Of-Terms)
 * [About DROP](About-DROP)
 * [Tech Stack](Tech-Stack)
 * [Features](Features)
@@ -36,3 +35,4 @@
     * [Test](test)
     * [Prod](prod)
 * [Useful Links](Useful-Links)
+* [Glossary of Terms](Glossary-Of-Terms)
