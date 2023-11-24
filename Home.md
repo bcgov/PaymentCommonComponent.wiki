@@ -6,8 +6,6 @@ cash management deposit files.
 
 ***
 
-* [Home](Home)
-
 * [Payments Overview](Payments-Overview)
 
 * [Glossary of Terms](Glossary-of-Terms)
