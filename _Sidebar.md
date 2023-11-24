@@ -4,7 +4,7 @@
 * [About DROP](About-DROP)
 * [Payments Overview](Payments-Overview)
 * [Features](Features)
-    * [Overview](Overview)
+    * [Application Overview](Application-Overview)
     * [Data Submission](data-submission)
     * [Record Matching](record-matching)
     * [Notifications](Notifications)
