@@ -1,3 +1,6 @@
+[Home](.) > [Deployments And Infrastructure](Deployments-and-Infrastructure) > **Terraform**
+***
+
 This project uses [terraform](https://www.terraform.io/) (iac) to manage infra and resources. The backend is configured to store the terraform state file in AWS S3 and the file hash is stored in a dynamo DB table in order track and lock the state. This is configured for each environment, and credentials must be obtained for each env in order to apply changes. Credentials can be found [here](https://login.nimbus.cloud.gov.bc.ca/api). The terraform commands are listed below. Please see the [Makefile](https://github.com/bcgov/PaymentCommonComponent/blob/main/Makefile) and the terraform directory in the repo for more information. 
 ```
 # ========================================
