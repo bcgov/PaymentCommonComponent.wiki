@@ -1,4 +1,5 @@
-
+[Home](.) > [Deployments And Infrastructure](Deployments-and-Infrastructure) > **Webpack Config**
+***
 
 Certain dependencies as well as any new lambdas that are added to the codebase must also be listed in the webpack config in order to build and deploy. The current webpack config file is shown below. Please refer [here](https://[webpack](https://webpack.js.org/).js.org/) for more configuration options and documentation.
 
