@@ -2,7 +2,7 @@
 
 * [Home](Home)
 * [Payments Overview](Payments-Overview)
-* [Glossary](Glossary)
+* [Glossary of Terms](Glossary-Of-Terms)
 * [About DROP](About-DROP)
 * [Tech Stack](Tech-Stack)
 * [Features](Features)
