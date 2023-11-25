@@ -1,4 +1,4 @@
-[Home](.) > [Features](features) > **Notifications**
+[Home](.) > [Features](features) > **Reports**
 ***
 
 ## Reports
