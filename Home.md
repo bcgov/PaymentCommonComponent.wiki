@@ -6,18 +6,12 @@ cash management deposit files.
 
 ***
 
-* [Payments Overview](Payments-Overview)
-
-* [Glossary of Terms](Glossary-of-Terms)
-
-* [About DROP](About-DROP)
-
-* [Tech Stack](Tech-Stack)
-
-* [Features](Features)
-
-* [Development](Development) 
-
-* [Deployments And Infrastructure](Deployments-And-Infrastructure)
-
-* [Useful Links](Useful-Links)
+[About DROP](https://github.com/bcgov/PaymentCommonComponent/wiki/About-DROP)
+[Payments Overview](https://github.com/bcgov/PaymentCommonComponent/wiki/Payments-Overview)
+[Application Overview](https://github.com/bcgov/PaymentCommonComponent/wiki/Application-Overview)
+[Features](https://github.com/bcgov/PaymentCommonComponent/wiki/Features)
+[Tech Stack](https://github.com/bcgov/PaymentCommonComponent/wiki/Tech-Stack)
+[Development](https://github.com/bcgov/PaymentCommonComponent/wiki/Development)
+[Deployments And Infrastructure](https://github.com/bcgov/PaymentCommonComponent/wiki/Deployments-And-Infrastructure)
+[Useful Links](https://github.com/bcgov/PaymentCommonComponent/wiki/Useful-Links)
+[Glossary of Terms](https://github.com/bcgov/PaymentCommonComponent/wiki/Glossary-Of-Terms)
