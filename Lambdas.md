@@ -13,6 +13,12 @@ lambdas locally you can run the following commands.
 make migrations-run
 ```
 
+#### Seed
+
+```bash
+make migrations-seed
+```
+
 #### Parse
 
 ```bash
