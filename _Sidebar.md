@@ -7,7 +7,7 @@
     * [Diagram](Diagram)
     * [Actions and Resources](actions-and-resources)
 * [Features](Features)
-    * [Data Submission](data-submission)
+    * [Data Submission](data)
     * [Record Matching](record-matching)
        * [Point Of Sale Matching](Point-Of-Sale-Matching)
        * [Cash Matching](cash-matching)
